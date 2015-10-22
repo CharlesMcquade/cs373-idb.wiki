@@ -15,7 +15,7 @@ The projected impacts upon using the MurikinMade database include the appreciati
 
 * Developers wants to display basic information about American vehicles, but not have to consult a huge database to extract data from. Our database provides a small subset of data that will allow developers to build their applications more quickly without having to scape data using a RESTful api that provides more information than needed.
 
-* Developers are genuinely interested in finding out some information about American vehicles. MurikinMade allows developers to survey the American vehicle brands to get an idea about the different types of cars each brand has.
+* Developers are genuinely interested in finding out some information about American vehicles. MurikinMade allows developers/users to survey the American vehicle brands to get an idea about the different types of cars each brand has.
 
 <br><br>
 Previous Page: [[Home]]  |  Next Page: [[Data Models]]
