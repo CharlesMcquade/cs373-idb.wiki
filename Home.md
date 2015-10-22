@@ -1,0 +1,32 @@
+# MurikinMade
+Made by Murikinz
+
+Making American vehicle searching great!
+
+# Team
+Derek Smith
+* Database Designer
+
+Charles Inglis
+* Systems Administrator
+* Backend Developer
+
+Animesh Gandhi
+* Frontend Designer/Developer
+
+Kevin Nguyen
+* Technical Writer
+* Database Designer
+
+Andy Ehlert
+* Frontend Developer
+* API Designer/Developer
+
+
+# Table of Contents
+
+[[Overview]] <br>
+[[Data Models]] <br>
+[[Database]] <br>
+[[Back End]] <br>
+[[Front End]] <br>
