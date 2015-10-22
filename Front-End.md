@@ -12,9 +12,9 @@ The About Page was based on the Agency Template, again by IronSummitMedia. Once 
 
 We used Jinja2 to extend the design of the navigation bar and the footer on the splash page and incorporated that design across all our pages. 
 
-##Model Instance Pages:
+##Model List Pages:
 
-The Model Instance Pages are reached from the links in the three buttons in the center of the home page. Each data model has its own Model Instance Page that displays a table filled with every instance of that data model along with all of its relevant information that was discussed on the [[Data Models]] page. 
+The Model List Pages are reached from the links in the three buttons in the center of the home page. Each data model has its own Model List Page that displays a table filled with every instance of that data model along with all of its relevant information that was discussed on the [[Data Models]] page. 
 
 The tables have the ability to have the rows sorted based on column values. This feature can be used by simply clicking the column title of the column that the user desires the order of the rows to be dependent on. Once clicked, a JavaScript function is called in sortable.js that quickly reorders the rows of the table to be in ascending or descending order based on the current state of the title cell that was clicked. When the rows are sorted in ascending order, a small arrow will appear next to the column title that will be pointing upward. On the other hand, when there is an arrow pointing downward next to the column title it is an indication that the rows are currently being sorted in descending order. We were able to implement this feature quickly using some source code implemented by Kryogenix Consulting, found at http://www.kryogenix.org/code/browser/sorttable/sorttable.js. The styling of the table was found at https://www.freshdesignweb.com/free-css-tables/.
 
