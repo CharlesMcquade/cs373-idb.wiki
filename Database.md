@@ -1,9 +1,5 @@
 ## Source
-We used the Edmunds Vehicle API to gather data for american made vehicle.
-
-Since the API is RESTful, we were given JSON objects that highlight different attributes for different types of vehicles.
-
-_insert code here_
+We used the Edmunds Vehicle API to gather data for american made vehicle. The [[Edmunds API|http://developer.edmunds.com/]] is a RESTful API which allows for ...
 
 
 We used Python to convert the JSON objects into dictionaries. From there, we extracted key components from the JSON objects that we wanted to use for the database.
