@@ -18,6 +18,14 @@ These attributes were chosen to represent a make simply because they are key poi
 
 ###Model
 Model represents a specific vehicle within a vehicle make. Examples include Challenger, Mustang, Explorer, etc. This data model is the most critical because it is a collection of all other models and data into one unique entity. Vehicle models contain multiple pieces of data that serve as links to other data models that are critical to our system and abstract data mapping. That can be seen in the UML.pdf file in the website public repository. This diagram clearly illustrates the Vehicle Model model's importance to the structure of the site because it is the center of the diagram that serves as a sort of pivot point in the website flow that links all of the information together.
+<em>Attributes</em>
+* Name - The name of the vehicle model
+* Make ID - An Id number that represents a vehicle make
+* Year - The year the vehicle model was manufactured
+* Price - The sales price of the vehicle model
+* Engine ID - An Id number that represents a vehicle engine
+* Type ID - An Id number that represents a vehicle type
+* Transmission ID - An Id number that represents a vehicle transmission
 
 <br>
 
