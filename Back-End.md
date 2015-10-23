@@ -73,3 +73,10 @@ In the above example, we covered the function in _views.py_ used to return a web
 
             </div>
       {% endblock %}
+
+Not your typical _.html_ source! At the very beginning, on line one, we can see the class analogy being exercised as _single_model.html_ _extends_ _index.html_, here it is again: 
+   
+ {% extends "index.html" %}
+
+For our project, _index.html_ acts as the _base_ page for all of our pages, and is formatted in such a way that every other page need only specify what elements of _index.html_ it would like to change or add, greatly reducing redundancy and improving overall efficiency and organization of the .html code. 
+
