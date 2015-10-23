@@ -3,7 +3,7 @@ Made by Murikinz
 
 Making American vehicle searching great!
 
-<murikinmade.us/>
+[murikinmade.us](murikinmade.us)
 
 # Team
 Derek Smith
