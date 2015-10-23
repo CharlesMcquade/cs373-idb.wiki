@@ -84,7 +84,7 @@ For our project, _index.html_ acts as the _base_ page for all of our pages, and 
     <link href="{{ url_for('static', filename='stylesheets/details-page.css') }}" rel="stylesheet">
     {% endblock %}
 
-In index.html, this block is declared and then immediately ended in order for other pages which extend index.html to add extra references to the <head> element if it needs to- like, for example, each of the tables needing reference to their respective javascript and css files. This page adds its style page and ends the block. Inside, we see double curly-brackets ({{ and }}) which tell jinja2 to evaluate that line, with url_for being a jinja2 function which evaluates the path to the specified filename, given the specified directory. We see another extension with 
+In index.html, this block is declared and then immediately ended in order for other pages which extend index.html to add extra references to the \<head\> element if it needs to- like, for example, each of the tables needing reference to their respective javascript and css files. This page adds its style page and ends the block. Inside, we see double curly-brackets ({{ and }}) which tell jinja2 to evaluate that line, with url_for being a jinja2 function which evaluates the path to the specified filename, given the specified directory. We see another extension with 
 
     {% block content %}
     ...
