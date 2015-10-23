@@ -40,7 +40,6 @@ All of this data was processed into our own json files to be put into the databa
 
 ![](https://github.com/CharlesMcquade/cs373-IDB1/blob/master/UML.png)
 
-
 ***
 ## SQLAlchemy Database
 At the core of MurikinMade.us is a MySQL database running under the [SQLAlchemy](http://www.sqlalchemy.org/) engine and Object Relational Mapper(ORM). Using SQLAlchemy enables vehicle information represented within Python objects to be added, deleted, and retrieved from the database by passing the objects to SQLAlchemy functions which interact with the database through the SQLAlchemy engine. All transactions are performed within "sessions" and must be committed for any changed to a table to be permanent. <br>
@@ -50,11 +49,34 @@ The SQLAlchemy object 'db' is created using the SQLAlchemy extension provided by
 This section aims to describe the intricate details of the model classes, namely the relationships that exist between them and how they can be used to reference each other. Code snippets will include a <em>db</em> object. This is an instance of the SQLAlchemy flask extension instantiated using the Flask app object. This allows all SQLAlchemy functions to be performed through the db object. 
 <br>
 #### Make Class:
-The Make class is used to store vehicle manufacturer details. It shares a one to many relationship with the <b>Model Class</b>, meaning each make can be a parent of multiple models, but every model can only belong to one make. A database relationship is used to represent the pairing of the two:
-`models = db.relationship('Model', backref="make", lazy='dynamic')`
+The Make class is used to store vehicle manufacturer details. It shares a one to many relationship with the <b>Model Class</b>, meaning each make can be a parent of multiple models, but every model can only belong to one make. A database relationship is used to represent the pairing of the two:<br>
+`  models = db.relationship('Model', backref="make", lazy='dynamic')`<br>
+<br>
 <em>models</em> is a relationship to the Model class. This allows a make object to retrieve a query object (because of the <em>dynamic</em> statement) of any models that it is a parent of. Since the relationship contains a <em>backref</em>, all models can access their make class parent via model.make, even though the model class does not have a make variable. 
 
-####
+#### Model Class:
+The Model Class is used to store vehicle model information. Each model instance contains information such as name, year, price, etc. Model contains a foreign key which links it to the Make relationship:<br>
+`  make_id = db.Column(db.Integer, db.ForeignKey('make.id')`<br>
+<br>
+The Model Class has a many to many relationship with the <b>Engine Class</b> and the <b>Type Class</b>. This means that each model instance can be associated with multiple engines, types, and vice-versa. A real world example of this is the Ford Focus. The vehicle can have a 2.0L and 2.3L engine as well as come in the hatchback and sedan types. Similarly, the engines it uses are also used in other vehicle models, and other models come in sedan and hatchback types. To map this complicated relationship the Model Class contains two relationships that link to engines and types and uses association tables declared as metadata to the database:<br>
+```
+#models <-> engines relationship
+engines = db.relationship("Engine", secondary=model_engine, backref="models", lazy="dynamic")
+#models <-> types relationship
+types = db.relationship("Type", secondary=model_type, backref="models", lazy="dynamic")
+#association tables for model<>engine, and model<>type 
+model_engine = db.Table('model_engine', db.metadata, db.Column('model_id', db.Integer, db.ForeignKey('model.id')), db.Column('engine_id', db.Integer, db.ForeignKey('engine.id')))
+model_type = db.Table('model_type', db.metadata, db.Column('model_id', db.Integer, db.ForeignKey('model.id')), db.Column('type_id', db.Integer, db.ForeignKey('type.id')))
+```
+<br>
+Using the association tables we can find all models, engines, and types mapped to each other via their id’s using join statements. This structure is used to avoid duplication in the model, engine, and type classes so that each entry can be unique. <br>
+#### Engine Class:
+The Engine Class is used to store engine statistics such as the number of cylinders, torque, fuel type, etc. Even though it shares a <b>many to many relationship to the Model Class</b> , the structure is much more simple. Since the Model Class creates the relationship between the two and links to an association table which uses the engine.id as a foreign key, SQLAlchemy automatically uses the engine.id primary key to tie the two together. 
+
+#### Type Class:
+The Type Class is used to store very basic type information. Although much more information is available through the [Edmunds API](http://developer.edmunds.com/api-documentation/overview/), the most intuitive information to use when describing a vehicle type is the name or style (SUV, sedan) and the number of doors. Like the Engine Class, the type shares a <b> many to many relationship to the Model Class</b>. Since the Model Class creates the relationship between the two and links to an association table which uses the type.id as a foreign key, SQLAlchemy automatically uses the typ.id primary key to tie the two together. 
+
+
 
 
 <br><br>
