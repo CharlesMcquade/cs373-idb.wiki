@@ -7,7 +7,8 @@
 The design principle behind the MurikinMade data model is fairly simple. The most intuitive way to search vehicles is by make, model, engine, and type. Our models are designed to encapsulate the key elements that make up each of these categories. <br>
 
 ### Make
-Make refers to the manufacturer of the vehicle. For example Ford, Dodge, and Chevrolet are all makes.<br> 
+Make refers to the manufacturer of the vehicle. For example Ford, Dodge, and Chevrolet are all makes.
+
 <em>Attributes</em>:
 * Name - Brand
 * Headquarter Location - City and State
@@ -18,6 +19,7 @@ These attributes were chosen to represent a make simply because they are key poi
 
 ###Model
 Model represents a specific vehicle within a vehicle make. Examples include Challenger, Mustang, Explorer, etc. This data model is the most critical because it is a collection of all other models and data into one unique entity. Vehicle models contain multiple pieces of data that serve as links to other data models that are critical to our system and abstract data mapping. That can be seen in the UML.pdf file in the website public repository. This diagram clearly illustrates the Vehicle Model model's importance to the structure of the site because it is the center of the diagram that serves as a sort of pivot point in the website flow that links all of the information together.
+
 <em>Attributes</em>
 * Name - The name of the vehicle model
 * Make ID - An Id number that represents a vehicle make
@@ -31,6 +33,7 @@ Model represents a specific vehicle within a vehicle make. Examples include Chal
 
 ###Engine
 The 'Engine' model represents a particular engine and a collection of relevant data that characterize its features and capabilities. Every engine is contained within at least one car and therefore shares a one-to-many relationship with the 'Model' model. 
+
 <em>Attributes</em>:
 * Name - what the engine is called
 * Cylinders - Number of Cylinders in the Engine
