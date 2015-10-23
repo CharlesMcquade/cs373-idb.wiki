@@ -18,15 +18,15 @@ The Model List Pages are reached from the links in the three buttons in the cent
 
 The tables have the ability to have the rows sorted based on column values. This feature can be used by simply clicking the column title of the column that the user desires the order of the rows to be dependent on. Once clicked, a JavaScript function is called in sortable.js that quickly reorders the rows of the table to be in ascending or descending order based on the current state of the title cell that was clicked. When the rows are sorted in ascending order, a small arrow will appear next to the column title that will be pointing upward. On the other hand, when there is an arrow pointing downward next to the column title it is an indication that the rows are currently being sorted in descending order. We were able to implement this feature quickly using some source code implemented by Kryogenix Consulting, found at http://www.kryogenix.org/code/browser/sorttable/sorttable.js. The styling of the table was found at https://www.freshdesignweb.com/free-css-tables/.
 
-The tables are populated with data using Jinja2. (Charles type here)
+The tables are populated with data by the templating engine Jinja 2, using the json files which emulate the models of our data. 
 
 ##Model Instance Pages:
 
-The model instance pages showcase information about a particular instance of our American vehicle models. On the left side of the page, it displays the name of a particular model (Vehicle Make, Engine, Vehicle Model). On the right side of the page, the attributes for that model is shown. These attributes displayed on the page are derived from our vehicle model architecture. All the model instance information is also populated using Jinja2. 
+The model instance pages showcase information about a particular instance of our American vehicle models. On the left side of the page, it displays the name of a particular model (Vehicle Make, Engine, Vehicle Model). On the right side of the page, the attributes for that model is shown. These attributes displayed on the page are derived from our vehicle model architecture. All the model instance information is also populated using Jinja 2. 
 
-Embedded media includes an image of the particular model. Examples include a Ford Mustang, an Engine, and the Ford logo. In attempt to embed media across linkable pages on the table, theres also a template image of a transmission machine. For phase 1, these images are static for now. In the next phase, the embedded media will be populated by referencing the Edumunds API to obtain the image associated with a particular JSON object result. It goes without saying that these results should pertain to the structure of our vehicle data model.
+Embedded media includes an image of the particular model. Examples include a Ford Mustang, an Engine, and the Ford logo. In attempt to embed media across linkable pages on the table, theres also a template image of a transmission machine. For phase 1, these images are static for now. In the next phase, the embedded media will be populated by referencing the Edmunds API to obtain the image associated with a particular JSON object result. It goes without saying that these results should pertain to the structure of our vehicle data model.
 
-From a design standpoint, the colors chosen on this page aims to conform to the overarching template outlined by the splash page. As with the rest of the pages on the site, basic Bootstrap templating was used to design the structure of the page.
+From a design standpoint, the colors chosen on this page aims to conform to the overarching template outlined by the splash page. As with the rest of the pages on the site, basic Bootstrap templates were used to assist in designing the basic structure of the page.
 
 <br><br>
 Previous Page: [[Back End]]
