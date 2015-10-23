@@ -6,6 +6,7 @@ to
 Fixed the logging issue- it was due to the port being a string rather than an int. 
 
 # The backend
+## Flask
 As per the project specifications, **Flask** is used as our website's backend. [[Flask|http://flask.pocoo.org/]] is "is a microframework for Python based on Werkzeug, Jinja 2 and good intentions.", it utilizes the view-model relation to render pages and query data, with a heavy emphasis on [[Jinja 2|http://jinja.pocoo.org/docs/dev/]] for templating. 
 
 In order to render a page, or _view_, a function must be assigned to that page. Then, a decorator specifying the route to that function must be wrapped around that function. For example: 
@@ -33,4 +34,5 @@ When navigating to the webpage for a specific model, one could type, for example
 
 We are defining the function to return the rendered template and pointing it toward the html page 'single_model.html'. We are also supplying the render_template() function named arguments. The named arguments are required by Jinja 2 to format the webpage prior to being sent to the client. Finally, this statement is enclosed within a try/except clause. This is, in essence, a reflex response to inquiries which are not valid due to either the make, model, or both not being in the database of vehicles. The _TemplateNotFound_ is an error raised by Jinja 2 if it cannot find the template specified, and we tell the function to abort and return the client a generic 404 - File Not Found error if this is the case. 
 
+## Jinja 2
  
