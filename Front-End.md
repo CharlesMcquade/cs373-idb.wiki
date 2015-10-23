@@ -22,7 +22,9 @@ The tables are populated with data using Jinja2. (Charles type here)
 
 ##Model Instance Pages:
 
-Test
+The model instance pages showcase information about a particular instance of our American vehicle models. On the left side of the page, it displays the name of a particular model (Vehicle Make, Engine, Vehicle Model). On the right side of the page, the attributes for that model is shown. These attributes displayed on the page are derived from our vehicle model architecture. All the model instance information is also populated using Jinja2.
+
+From a design standpoint, the colors chosen on this page aims to conform to the overarching template outlined by the splash page. As with the rest of the pages on the site, basic Bootstrap templating was used to design the structure of the page.
 
 <br><br>
 Previous Page: [[Back End]]
