@@ -1,5 +1,35 @@
 ## Source
-We used the Edmunds Vehicle API to gather data for american made vehicle. The [[Edmunds API|http://developer.edmunds.com/]] is a RESTful API which allows for ...
+We used the Edmunds Vehicle API to gather data for american made vehicle. The [[Edmunds API|http://developer.edmunds.com/]] is a RESTful API which allows, after signing up on their website,  two queries a second with a maximum of five thousand queries per day. Below is the basic class created to interface with the API: 
+    class EdmundsAPI() :
+	def __init__(self) :
+		pass
+	def get_makes(self):
+		r = requests.get("{BASE_URL}/makes?fmt=json&api_key={API_KEY}".format(BASE_URL, API_KEY=API_KEY))
+		get = json.loads(r.text)
+		return get 
+
+	def get_car_engine(self, style_id):
+		r = requests.get("{BASE_URL}/styles/{style_id}/engines?fmt=json&api_key={API_KEY}".format(BASE_URL=BASE_URL, style_id=style_id, API_KEY=API_KEY))
+		get = json.loads(r.text)
+		return get 
+
+	def get_car_style(self, style_id):
+		r = requests.get("{BASE_URL}/styles/{style_id}?fmt=json&api_key={API_KEY}".format(BASE_URL=BASE_URL, style_id=style_id, API_KEY=API_KEY))
+		get = json.loads(r.text)
+		return get 
+
+
+	def get_styles(self, make, model, year) :
+		r = requests.get("{BASE_URL}/{make}/{model}/{year}/styles?fmt=json&api_key={API_KEY}&view=full".format(BASE_URL=BASE_URL, API_KEY=API_KEY, **locals()))
+		get = json.loads(r.text) 
+		return get 
+ get_makes() returns with a response which has all makes, with each make containing a list of all models belonging to that make, with each model containing a list of each year that model was produced. Finally, each year comes with an id, identifying it as the specific make/model/year combo. This id can be used to query the database for the numerous styles that specific make/model/year comes in, but it is also possible to query the API for the make/model/year by name (which is what is done in the class above). For this project, we are looking at American-made vehicles, so we chose three models for the first iteration of the project from three different makes and found their newest year, then made a request to the API asking for their styles. The request returns a json which contains a list of the numerous styles available.  In order to not saturate our database with too much information on every specific model, we elected to choose the style of every model which had the most complete information- as some styles lack extra information like price, MPG, etc. If a style with complete information on every category we elected to display didn't exist (which is common, especially for newer vehicles which haven't had their prices or MPG data released yet), we simply chose the first style in the list that was returned. 
+
+Finally, with each style returned, we chose information that we believed would most completely convey the overall summary of the vehicle without saturating the potential user with too much information. With the data chosen, a pseudo-model was created called 'Type', which consists of each possible combination of: the vehicle's size (compact, midsize, large), , its submodel(consists of the number of doors concatenated with the specific body type of the vehicle), the fuel type(electric, gas, hybrid, flex-fuel, disel), and how many driven wheels it has (4WD, AWD, FWD, RWD). This extra model was created for the future iteration of the website, so that when more vehicles are included it will be easy to find very similar vehicles by their type. 
+
+Another pseudo-model was also created for the transmission which dictates whether it is automatic or manual and how many speeds/gears it has. 
+
+All of this data was processed into our own json files to be put into the database for the next iteration of the project. However, the data is also used currently to populate the website directly from the jsons. 
 
 
 We used Python to convert the JSON objects into dictionaries. From there, we extracted key components from the JSON objects that we wanted to use for the database.
