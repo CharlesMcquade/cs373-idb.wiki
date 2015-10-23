@@ -35,7 +35,7 @@ When navigating to the webpage for a specific model, one could type, for example
 We are defining the function to return the rendered template and pointing it toward the html page 'single_model.html'. We are also supplying the render_template() function named arguments. The named arguments are required by Jinja 2 to format the webpage prior to being sent to the client. Finally, this statement is enclosed within a try/except clause. This is, in essence, a reflex response to inquiries which are not valid due to either the make, model, or both not being in the database of vehicles. The _TemplateNotFound_ is an error raised by Jinja 2 if it cannot find the template specified, and we tell the function to abort and return the client a generic **404 - File Not Found** error if this is the case. 
 
 ## Jinja 2
-[[Jinja 2|http://jinja.pocoo.org/docs/dev/]] is a powerful [[template processor|https://en.wikipedia.org/wiki/Template_processor]] packaged with Flask which follows an object-oriented design. In summary, each _.html_ page can be related to a class and broken up into blocks. A page can extend another, wherein it inherits all of the code from the parent's page, unless it dictates its own block with the same name, in which case it will take on its own code for each specified block. Furthermore, declarations, statements and expressions can be included in pages using Jinja 2's syntax which subsequently interpreted and processed by the processor prior to serving the fully formatted page. 
+[[Jinja 2|http://jinja.pocoo.org/docs/dev/]] is a powerful [[template processor|https://en.wikipedia.org/wiki/Template_processor]] packaged with Flask which follows allows inheritance and in-line python. In summary, each _.html_ page can be related to a class and broken up into blocks. A page can extend another, wherein it inherits all of the code from the parent's page, unless it dictates its own block with the same name, in which case it will take on its own code for each specified block. Furthermore, declarations, statements and expressions can be included in pages using Jinja 2's syntax which subsequently interpreted and processed by the processor prior to serving the fully formatted page. 
 
 In the above example, we covered the function in _views.py_ used to return a webpage populated with the information on a specific model. We said that Jinja 2 is passed the page and named arguments (which it must be expecting) and then handles rendering the page. We'll further use this example to expand on the Jinja 2's capabilities utilized by this project. Here is the html code for _single_model.html_
 
@@ -74,7 +74,7 @@ In the above example, we covered the function in _views.py_ used to return a web
             </div>
       {% endblock %}
 
-Not your typical _.html_ source! At the very beginning, on line one, we can see the class analogy being exercised as _single_model.html_ _extends_ _index.html_, here it is again: 
+Not your typical _.html_ source! At the very beginning, on line one, we can see inheritance being exercised as _single_model.html_ _extends_ _index.html_, here it is again: 
    
     {% extends "index.html" %}
 
