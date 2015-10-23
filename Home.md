@@ -15,8 +15,8 @@ Animesh Gandhi
 * Frontend Designer/Developer
 
 Kevin Nguyen
-* Technical Writer
 * Database Designer
+* Frontend Developer
 
 Andy Ehlert
 * Frontend Developer
