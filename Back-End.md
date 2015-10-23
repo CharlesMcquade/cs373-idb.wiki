@@ -35,6 +35,41 @@ When navigating to the webpage for a specific model, one could type, for example
 We are defining the function to return the rendered template and pointing it toward the html page 'single_model.html'. We are also supplying the render_template() function named arguments. The named arguments are required by Jinja 2 to format the webpage prior to being sent to the client. Finally, this statement is enclosed within a try/except clause. This is, in essence, a reflex response to inquiries which are not valid due to either the make, model, or both not being in the database of vehicles. The _TemplateNotFound_ is an error raised by Jinja 2 if it cannot find the template specified, and we tell the function to abort and return the client a generic **404 - File Not Found** error if this is the case. 
 
 ## Jinja 2
-[[Jinja 2|http://jinja.pocoo.org/docs/dev/]] is a powerful [[template processor|https://en.wikipedia.org/wiki/Template_processor]] packaged with Flask which follows an object-oriented design. In summary, each _.html_ page can be related to a > class and broken up into > blocks. A page can extend another, wherein it inherits all of the code from the parent's page, unless it dictates its own block with the same name, in which case it will take on its own code for each specified block. Furthermore, declarations, statements and expressions can be included using Jinja 2's syntax into pages which is then interpreted and processed by Jinja 2 prior to serving the fully formatted page. 
+[[Jinja 2|http://jinja.pocoo.org/docs/dev/]] is a powerful [[template processor|https://en.wikipedia.org/wiki/Template_processor]] packaged with Flask which follows an object-oriented design. In summary, each _.html_ page can be related to a class and broken up into blocks. A page can extend another, wherein it inherits all of the code from the parent's page, unless it dictates its own block with the same name, in which case it will take on its own code for each specified block. Furthermore, declarations, statements and expressions can be included in pages using Jinja 2's syntax which subsequently interpreted and processed by the processor prior to serving the fully formatted page. 
 
 In the above example, we covered the function in _views.py_ used to return a webpage populated with the information on a specific model. We said that Jinja 2 is passed the page and named arguments (which it must be expecting) and then handles rendering the page. We'll further use this example to expand on the Jinja 2's capabilities utilized by this project. Here is the html code for _single_model.html_
+
+    {% extends "index.html" %}
+    {% block extra_head %}
+    <link href="{{ url_for('static', filename='stylesheets/details-page.css') }}" rel="stylesheet">
+    {% endblock %}
+
+        {% block content %}
+            <div class="jumbotron content-section-a">
+                <div class="container">
+                    <div class="col-lg-6">
+                        <h1>{{ make_name.title() }} {{ model_name.title() }}</h1>
+                        <a href="#">Media</a>
+                    </div>
+                    <div class="col-lg-6">
+                        <ul class="list-unstyled">
+                            {% for k, v in model.items() %} 
+                            {% if k == 'engine_id' %}
+                            <li><h3>{{ k.title() }}</h3> <p><a href="/engines/{{ v }}">{{ v }}</a></p></li>
+                            {% elif k == 'make_id' %}
+                            <li><h3>Make</h3> <p><a href="/makes/{{ make_name }}">{{ make_name }}</a></p></li>
+                            {% elif k == 'type_id' %}
+                            <li><h3>{{ k.title() }}</h3> <p><a href="/types/{{ v }}">{{ v }}</a></p></li>
+                            {% elif k == 'transmission_id' %}
+                            <li><h3>{{ k.title() }}</h3> <p><a href="/transmissions/{{ v }}">{{ v }}</a></p></li>
+                             {% elif k != 'id' %}
+                            <li><h3>{{ k.title() }}</h3> <p>{{ v }}</p></li>
+                            {% endif %}
+                            {% endfor %}
+                        </ul>
+                    </div>
+                </div>
+
+
+            </div>
+      {% endblock %}
