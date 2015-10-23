@@ -3,7 +3,7 @@ Made by Murikinz
 
 Making American vehicle searching great!
 
-[murikinmade.us](www.murikinmade.us)
+<www.murikinmade.us>
 
 # Team
 Derek Smith
