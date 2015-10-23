@@ -1,5 +1,6 @@
 ## Source
 We used the Edmunds Vehicle API to gather data for american made vehicle. The [[Edmunds API|http://developer.edmunds.com/]] is a RESTful API which allows, after signing up on their website,  two queries a second with a maximum of five thousand queries per day. Below is the basic class created to interface with the API: 
+    
     class EdmundsAPI() :
 	def __init__(self) :
 		pass
