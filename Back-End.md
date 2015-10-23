@@ -76,7 +76,36 @@ In the above example, we covered the function in _views.py_ used to return a web
 
 Not your typical _.html_ source! At the very beginning, on line one, we can see the class analogy being exercised as _single_model.html_ _extends_ _index.html_, here it is again: 
    
- {% extends "index.html" %}
+    {% extends "index.html" %}
 
-For our project, _index.html_ acts as the _base_ page for all of our pages, and is formatted in such a way that every other page need only specify what elements of _index.html_ it would like to change or add, greatly reducing redundancy and improving overall efficiency and organization of the .html code. 
+For our project, _index.html_ acts as the _base_ page for all of our pages, and is formatted in such a way that every other page need only specify what elements of _index.html_ it would like to change or add, greatly reducing redundancy and improving overall efficiency and organization of the .html code. The next line of code exercises the ability to add code to the base page: 
 
+    {% block extra_head %}
+    <link href="{{ url_for('static', filename='stylesheets/details-page.css') }}" rel="stylesheet">
+    {% endblock %}
+
+In index.html, this block is declared and then immediately ended in order for other pages which extend index.html to add extra references to the <head> element if it needs to- like, for example, each of the tables needing reference to their respective javascript and css files. This page adds its style page and ends the block. Inside, we see double curly-brackets ({{ and }}) which tell jinja2 to evaluate that line, with url_for being a jinja2 function which evaluates the path to the specified filename, given the specified directory. We see another extension with 
+
+    {% block content %}
+    ...
+
+Which is declared in index.html. Each .html file in our project uses this block for its primary content. A few interesting lines are inside the block as well, the first one: 
+    
+    ...
+    <h1>{{ make_name.title() }} {{ model_name.title() }}</h1>
+    ...
+
+Here, make_name and model_name are two variables passed in by the render_template() function call in _views.py_. These are self-explanatory: the make and model name, respectively. The .title() after each is simply a string python function to capitalize each word in the string. The next clause demonstrates how the data from the json files (which are loaded into memory in the form of a dict) populate the information that will be displayed to the user. 
+
+    {% for k, v in model.items() %} 
+       ...
+    {% endfor %}
+
+The {% and %} enclose a for loop which loops through the keys/values of the model dict passed in by render_template(). This iterates over each data field for the specific model and populates the list of data. The 
+
+    {% if k == 'engine_id' %}
+        ...
+    {% endif %}
+and other fields are just specific conditions to correctly format each list item. 
+
+The power of jinja 2 is clearly demonstrated through our site. We have a massive amount of data being served by the backend, with each vehicle belonging to a make, a type, and references to specific pages with more details on their type, engine, and transmission. This is all done easily with jinja 2, and allows a very organized, minimalistic structure to the code for each page. 
