@@ -17,6 +17,7 @@ Make refers to the manufacturer of the vehicle. For example Ford, Dodge, and Che
 These attributes were chosen to represent a make simply because they are key points of interest when searching for information about a brand. A user would not have to spend time researching elsewhere for basic company information. <br>
 
 ###Model
+Model represents a specific vehicle within a vehicle make. Examples include Challenger, Mustang, Explorer, etc. This data model is the most critical because it is a collection of all other models and data into one unique entity. Vehicle models contain multiple pieces of data that serve as links to other data models that are critical to our system and abstract data mapping. That can be seen in the UML.pdf file in the website public repository. This diagram clearly illustrates the Vehicle Model model's importance to the structure of the site because it is the center of the diagram that serves as a sort of pivot point in the website flow that links all of the information together.
 
 <br>
 
