@@ -17,14 +17,20 @@ In order to render a page, or _view_, a function must be assigned to that page. 
 	    except TemplateNotFound:
 		    abort(404) 
 The above function is responsible for rendering the html page for a specific model. Notice the arguments in the wrapper function enclosed by '<>':
+
     @app.route('/models/<make>/<model>')
+
 This tells the wrapper that we are expecting two arguments, namely make and model, to be specified in the url path. This is shown in the parameter list of the function: 
+
     def single_model(make, model):
+
 When navigating to the webpage for a specific model, one could type, for example '<url-here>/models/chevrolet/camaro'. Subsequently, 'chevrolet' and 'camaro' will be passed as the _make_ and _model_ variables to the function, respectively. Now we can examine the next bit of code, where we return the rendered template: 
+
     try:
         return render_template('single_model.html', make_name=make, model_name=model, model=models_dict[make][model])
     except TemplateNotFound:
         abort(404)
+
 We are defining the function to return the rendered template and pointing it toward the html page 'single_model.html'. We are also supplying the render_template() function named arguments. The named arguments are required by Jinja 2 to format the webpage prior to being sent to the client. Finally, this statement is enclosed within a try/except clause. This is, in essence, a reflex response to inquiries which are not valid due to either the make, model, or both not being in the database of vehicles. The _TemplateNotFound_ is an error raised by Jinja 2 if it cannot find the template specified, and we tell the function to abort and return the client a generic 404 - File Not Found error if this is the case. 
 
  
