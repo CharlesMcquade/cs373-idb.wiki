@@ -8,7 +8,7 @@ The Navbar was tailored to stay fixed to the top of the splash page. The Home an
 
 ##About page:
 
-The About Page was based on the Agency Template, again by IronSummitMedia. Once again, the source files were modified, but not as heavily to suit to our needs. Instead of the single row in the original file, we created 2 rows, so that all the team-members images can be viewed clearly. Each team-member has a bio, their responsibilities, the number of commits, issues and unnit tests that they participated in. At the end of the About page, there is a list which details the total number of commits, issues, unit tests as well as the links to the Github repo, issues tracker and the wiki page. 
+The About Page was based on the Agency Template, again by IronSummitMedia. Once again, the source files were modified, but not as heavily to suit to our needs. Instead of the single row in the original file, we created 2 rows, so that all the team-members images can be viewed clearly. Each team-member has a bio, their responsibilities, the number of commits, issues and unit tests that they participated in. At the end of the About page, there is a list which details the total number of commits, issues, unit tests as well as the links to the Github repo, issues tracker and the wiki page. 
 
 We used Jinja2 to extend the design of the navigation bar and the footer on the splash page and incorporated that design across all our pages. 
 
