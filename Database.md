@@ -38,8 +38,6 @@ Another pseudo-model was created for the transmission which dictates whether it 
 
 All of this data was processed into our own json files to be put into the database for the next iteration of the project. However, the data is also used currently to populate the website directly from the jsons. 
 
-![](https://github.com/CharlesMcquade/cs373-IDB1/blob/master/UML.png)
-
 ***
 ## SQLAlchemy Database
 At the core of MurikinMade.us is a MySQL database running under the [SQLAlchemy](http://www.sqlalchemy.org/) engine and Object Relational Mapper(ORM). Using SQLAlchemy enables vehicle information represented within Python objects to be added, deleted, and retrieved from the database by passing the objects to SQLAlchemy functions which interact with the database through the SQLAlchemy engine. All transactions are performed within "sessions" and must be committed for any changed to a table to be permanent. <br>
