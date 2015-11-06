@@ -5,6 +5,21 @@ to
     app.run(host='0.0.0.0', port=80)
 Fixed the logging issue- it was due to the port being a string rather than an int. 
 
+## The Setup
+With the aforementioned issues covered, we'll go into a little more detail as to how we set up the server on Rackspace. Upon creation of the virtual machine that is to run our server, Rackspace gives you a randomly generated root password to initially ssh into the server with. The first thing we did following the first ssh in was to change the root password to improve security. 
+
+Next, we ran [[Everett Toew's|https://github.com/everett-toews]] [[secure.sh|https://github.com/everett-toews/rackspace-developer-doubleplusgood/blob/gh-pages/scripts/secure.sh]] script, after we made some slight modifications to it for our liking. The modifications and scripts derived from Everett's can be viewed [[here|https://github.com/CharlesMcquade/serversetup]].
+
+Primarily, our rendition of Everett's secure.sh removes the adding of a default user and separates that functionality into another bash script (the one named add_user.sh on the repo), in order to add multiple users. add_user.sh also asks for a file containing the public key of the user so that they may ssh in. It also doesn't disable root login, this was disabled because we lost a few virtual machines to incorrect configurations at first, but it is recommended that you disable it as soon as you can confirm that you can ssh in on other accounts. The accounts have sudo access.
+
+In order for everyone in the project group to be able to modify files on the server that may not be owned by them, we created a group under linux and added all of the users to that group (projgrp), subsequently ensuring that all files added to the server for the purpose of being used on the website were owned by that group. This allows everyone in the group an equal amount of power over the server, while also protecting it from those not in the project group. 
+
+After all of the users had been created and it was confirmed we could all login, we cloned the repo into a directory on the machine and verified we could all modify data within that directory (after adding that directory and all subsequent files to be owned by the projgrp group. Once this was confirmed, we proceeded to make an isolated python3 environment for development on the server and agreed on a shared name/group of packages to be installed so that we could also work on the website from our local machines. The packages we used were:
+
+* requests
+* Flask
+* Flask-SQLAlchemy
+
 # The backend
 ## Flask
 As per the project specifications, **Flask** is used as our website's backend. [[Flask|http://flask.pocoo.org/]] is "is a microframework for Python based on Werkzeug, Jinja 2 and good intentions.", it utilizes the view-model relation to render pages and query data, with a heavy emphasis on [[Jinja 2|http://jinja.pocoo.org/docs/dev/]] for templating. 
