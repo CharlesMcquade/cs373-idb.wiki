@@ -16,9 +16,9 @@ In order for everyone in the project group to be able to modify files on the ser
 
 After all of the users had been created and it was confirmed we could all login, we cloned the repo into a directory on the machine and verified we could all modify data within that directory (after adding that directory and all subsequent files to be owned by the projgrp group. Once this was confirmed, we proceeded to make an isolated python3 environment for development on the server and agreed on a shared name/group of packages to be installed so that we could also work on the website from our local machines. The packages we used were:
 
-* requests
-* Flask
-* Flask-SQLAlchemy
+* [[requests|http://docs.python-requests.org/en/latest/]]
+* [[Flask|http://flask.pocoo.org/]]
+* [[Flask-SQLAlchemy|https://pythonhosted.org/Flask-SQLAlchemy/]]
 
 # The backend
 ## Flask
