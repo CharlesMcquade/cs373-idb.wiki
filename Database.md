@@ -76,6 +76,8 @@ The Engine Class is used to store engine statistics such as the number of cylind
 #### Type Class:
 The Type Class is used to store very basic type information. Although much more information is available through the [Edmunds API](http://developer.edmunds.com/api-documentation/overview/), the most intuitive information to use when describing a vehicle type is the name or style (SUV, sedan) and the number of doors. Like the Engine Class, the type shares a <b> many to many relationship to the Model Class</b>. Since the Model Class creates the relationship between the two and links to an association table which uses the type.id as a foreign key, SQLAlchemy automatically uses the typ.id primary key to tie the two together. 
 
+#### Transmission Class:
+The Transmission class is used to store transmission information. It is modeled very closely to the Engine class and also shares a <b>many to many relationship to the Model Class</b>. The transmission id and model id are both used in the model_transmission metadata table to link the two together. With this construct it is easy to request all models containing this transmission by querying transmission_object.models.all().
 
 
 
