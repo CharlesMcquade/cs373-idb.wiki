@@ -45,7 +45,24 @@ The 'Engine' model represents a particular engine and a collection of relevant d
 We chose these attributes to represent the 'Engine' model because they are the key points of interest when discussing what makes an engine unique from other engines. In turn, the engines are what make different vehicle models unique, therefore the relevance of these points extends to the vehicle models and serves to differentiate them from one another. <br>
 
 ###Type
-The 'Type' model 
+The 'Type' model represent a certain type of vehicle. Vehicles of the same type can be from different makes and models, therefore creating a link between vehicles that transcends other data models and makes the website more 
+interconnected. Type has a many-to-many relationship with vehicle models because one type can have many different vehicles models but a vehicle model can only have one type. Type has a many-to many relationship with makes because a type can belong to many different makes and a make can manufacture many different types of vehicles. 
+
+<em>Attributes</em>:
+* Name - what the vehicle type is called
+* Doors - the number of doors on the vehicle type
+* ID - the identifier for a specific vehicle type
+
+<br>
+
+###Transmission
+The 'Transmission' model represent a specific transmission that is put into a vehicle when it is manufactured. 
+
+<em>Attributes</em>:
+* Name - the name of the transmission
+* Type - the specific type of the transmission
+* Vehicles - a list of vehicles that contain the transmission
+* Number of Speeds - the number of gears the transmission has
 
 <br><br>
 Previous Page: [[Overview]]  |  Next Page: [[Database]]
