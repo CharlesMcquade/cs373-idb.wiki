@@ -124,3 +124,6 @@ The {% and %} enclose a for loop which loops through the keys/values of the mode
 and other fields are just specific conditions to correctly format each list item. 
 
 The power of jinja 2 is clearly demonstrated through our site. We have a massive amount of data being served by the backend, with each vehicle belonging to a make, a type, and references to specific pages with more details on their type, engine, and transmission. This is all done easily with jinja 2, and allows a very organized, minimalistic structure to the code for each page. 
+
+<br><br>
+Previous Page: [[Database]]  |  Next Page: [[Front End]]
