@@ -18,4 +18,4 @@ The projected impacts upon using the MurikinMade database include the appreciati
 * Developers are genuinely interested in finding out some information about American vehicles. MurikinMade allows developers/users to survey the American vehicle brands to get an idea about the different types of cars each brand has.
 
 <br><br>
-Previous Page: [[Home]]  |  Next Page: [[Search Engine]]
+Previous Page: [[Home]]  |  Next Page: [[Data Models]]
