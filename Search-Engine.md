@@ -11,7 +11,7 @@ For example, a user may provide the string 'detroit' as input. Our database cont
 
 ***
 ##The FrontEnd Connection
-<andy put some shit here>
+We were able to add a search bar to the navigation bar that will pass all search strings to 'search_func' in views.py. From here we use the search.py function 'query' to return a list of results ans pass these to the search.html page which implements jinja to loop over the results and display them in a table. The tables are tabbed by their associated database model name so that a user can easily see the results only associated with a specific database model, such as all Make results, or all Engine results. 
 <br><br>
 
 ***
