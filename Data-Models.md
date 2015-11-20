@@ -1,4 +1,4 @@
-![](https://github.com/CharlesMcquade/cs373-IDB1/blob/master/UML.png)
+![](https://github.com/CharlesMcquade/cs373-idb/blob/master/UML.png)
 
 ***
 
