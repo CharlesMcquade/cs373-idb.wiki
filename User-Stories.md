@@ -90,7 +90,7 @@
 
 ### Embedded video onto the splash page <br>
 
-<em>Description<em/>: The previous state of the splash page was not engaging enough to users, so we wanted to embed a background video that is relevant to our website. <br>
+<em>Description</em>: The previous state of the splash page was not engaging enough to users, so we wanted to embed a background video that is relevant to our website. <br>
 
 <em>Acceptance Criteria</em>: The embedded video would show up on the splash page and be darker than usual in order for it not to pertrude the text on the page. <br>
 
