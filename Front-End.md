@@ -28,5 +28,10 @@ Embedded media includes an image of the particular model. Examples include a For
 
 From a design standpoint, the colors chosen on this page aims to conform to the overarching template outlined by the splash page. As with the rest of the pages on the site, basic Bootstrap templates were used to assist in designing the basic structure of the page.
 
+##Animations
+
+For phase 3, we integrated animations to the website in order to enhance the presentation. Animsition (http://git.blivesta.com/animsition/) was used to create fade transitions while navigating between pages. An obvious advantage of using this jQuery plugin is that it does display fairly nice animations that could be leveraged in the future. A disadvantage is the load time that the plugin inccurs, where the website would always show a loading circle whenever the page is loaded for the first time.
+
+
 <br><br>
 Previous Page: [[Back End]]  |  Next Page: [[Search Engine]]
