@@ -27,8 +27,8 @@ Andy Ehlert
 
 # Table of Contents
 
-[[2. Overview]] <br>
-[[3. Data Models]] <br>
+[[Overview]] <br>
+[[Data Models]] <br>
 [[Database]] <br>
 [[Back End]] <br>
 [[Front End]] <br>
