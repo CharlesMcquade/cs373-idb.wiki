@@ -26,17 +26,21 @@
 
 <em>Acceptance Criteria</em>: The design principle behind the MurikinMade data model is fairly simple. The most intuitive way to search vehicles is by make, model, engine, and type. Our models are designed to encapsulate the key elements that make up each of these categories. <br>
 
-<em>Summary</em>: The design principle behind the MurikinMade data model is fairly simple. The most intuitive way to search vehicles is by make, model, engine, and type. Our models are designed to encapsulate the key elements that make up each of these categories. <br>
+<em>Summary</em>:
+ * Estimated Completion Time: 
+ * Actual Completion Time: 
 
 ## Story Four
 
-### User Shrinks the Browser Window <br>
+### User <br>
 
 <em>Description</em>: The design principle behind the MurikinMade data model is fairly simple. The most intuitive way to search vehicles is by make, model, engine, and type. Our models are designed to encapsulate the key elements that make up each of these categories. <br>
 
 <em>Acceptance Criteria</em>: The design principle behind the MurikinMade data model is fairly simple. The most intuitive way to search vehicles is by make, model, engine, and type. Our models are designed to encapsulate the key elements that make up each of these categories. <br>
 
-<em>Summary</em>: The design principle behind the MurikinMade data model is fairly simple. The most intuitive way to search vehicles is by make, model, engine, and type. Our models are designed to encapsulate the key elements that make up each of these categories. <br>
+<em>Summary</em>:
+ * Estimated Completion Time: 
+ * Actual Completion Time: 
 
 ## Story Five
 
@@ -46,7 +50,9 @@
 
 <em>Acceptance Criteria</em>: The design principle behind the MurikinMade data model is fairly simple. The most intuitive way to search vehicles is by make, model, engine, and type. Our models are designed to encapsulate the key elements that make up each of these categories. <br>
 
-<em>Summary</em>: The design principle behind the MurikinMade data model is fairly simple. The most intuitive way to search vehicles is by make, model, engine, and type. Our models are designed to encapsulate the key elements that make up each of these categories. <br>
+<em>Summary</em>:
+ * Estimated Completion Time: 
+ * Actual Completion Time: 
 
 ## Story Six
 
@@ -56,7 +62,9 @@
 
 <em>Acceptance Criteria</em>: The design principle behind the MurikinMade data model is fairly simple. The most intuitive way to search vehicles is by make, model, engine, and type. Our models are designed to encapsulate the key elements that make up each of these categories. <br>
 
-<em>Summary</em>: The design principle behind the MurikinMade data model is fairly simple. The most intuitive way to search vehicles is by make, model, engine, and type. Our models are designed to encapsulate the key elements that make up each of these categories. <br>
+<em>Summary</em>:
+ * Estimated Completion Time: 
+ * Actual Completion Time: 
 
 ## Story Seven
 
@@ -66,7 +74,9 @@
 
 <em>Acceptance Criteria</em>: The design principle behind the MurikinMade data model is fairly simple. The most intuitive way to search vehicles is by make, model, engine, and type. Our models are designed to encapsulate the key elements that make up each of these categories. <br>
 
-<em>Summary</em>: The design principle behind the MurikinMade data model is fairly simple. The most intuitive way to search vehicles is by make, model, engine, and type. Our models are designed to encapsulate the key elements that make up each of these categories. <br>
+<em>Summary</em>:
+ * Estimated Completion Time: 
+ * Actual Completion Time: 
 
 ## Story Eight
 
@@ -76,7 +86,9 @@
 
 <em>Acceptance Criteria</em>: The design principle behind the MurikinMade data model is fairly simple. The most intuitive way to search vehicles is by make, model, engine, and type. Our models are designed to encapsulate the key elements that make up each of these categories. <br>
 
-<em>Summary</em>: The design principle behind the MurikinMade data model is fairly simple. The most intuitive way to search vehicles is by make, model, engine, and type. Our models are designed to encapsulate the key elements that make up each of these categories. <br>
+<em>Summary</em>:
+ * Estimated Completion Time: 
+ * Actual Completion Time: 
 
 ## Story Nine
 
@@ -86,7 +98,9 @@
 
 <em>Acceptance Criteria</em>: The design principle behind the MurikinMade data model is fairly simple. The most intuitive way to search vehicles is by make, model, engine, and type. Our models are designed to encapsulate the key elements that make up each of these categories. <br>
 
-<em>Summary</em>: The design principle behind the MurikinMade data model is fairly simple. The most intuitive way to search vehicles is by make, model, engine, and type. Our models are designed to encapsulate the key elements that make up each of these categories. <br>
+<em>Summary</em>:
+ * Estimated Completion Time: 
+ * Actual Completion Time: 
 
 ## Story Ten
 
@@ -96,7 +110,9 @@
 
 <em>Acceptance Criteria</em>: The design principle behind the MurikinMade data model is fairly simple. The most intuitive way to search vehicles is by make, model, engine, and type. Our models are designed to encapsulate the key elements that make up each of these categories. <br>
 
-<em>Summary</em>: The design principle behind the MurikinMade data model is fairly simple. The most intuitive way to search vehicles is by make, model, engine, and type. Our models are designed to encapsulate the key elements that make up each of these categories. <br>
+<em>Summary</em>:
+ * Estimated Completion Time: 
+ * Actual Completion Time: 
 
 <br><br>
 Previous Page: [[Search Engine]]
