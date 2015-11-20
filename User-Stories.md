@@ -88,27 +88,30 @@
 
 ## Story Nine
 
-### User Shrinks the Browser Window <br>
+### Embedded video onto the splash page <br>
 
-<em>Description</em>: The design principle behind the MurikinMade data model is fairly simple. The most intuitive way to search vehicles is by make, model, engine, and type. Our models are designed to encapsulate the key elements that make up each of these categories. <br>
+<em>Description<em/>: The previous state of the splash page was not engaging enough to users, so we wanted to embed a background video that is relevant to our website. <br>
 
-<em>Acceptance Criteria</em>: The design principle behind the MurikinMade data model is fairly simple. The most intuitive way to search vehicles is by make, model, engine, and type. Our models are designed to encapsulate the key elements that make up each of these categories. <br>
+<em>Acceptance Criteria</em>: The embedded video would show up on the splash page and be darker than usual in order for it not to pertrude the text on the page. <br>
 
-<em>Summary</em>:
- * Estimated Completion Time: 
- * Actual Completion Time: 
+<em>Summary</em>
+* Estimated Completion Time: 13
+* Actual Completion Time: 13
+
 
 ## Story Ten
 
-### User Shrinks the Browser Window <br>
+### Integrate animations on the website <br>
 
-<em>Description</em>: The design principle behind the MurikinMade data model is fairly simple. The most intuitive way to search vehicles is by make, model, engine, and type. Our models are designed to encapsulate the key elements that make up each of these categories. <br>
+<em>Description</em>: We wanted to make our website more responsive and live, so we decided to incorporate animations for transitioning pages. <br>
 
-<em>Acceptance Criteria</em>: The design principle behind the MurikinMade data model is fairly simple. The most intuitive way to search vehicles is by make, model, engine, and type. Our models are designed to encapsulate the key elements that make up each of these categories. <br>
+<em>Acceptance Criteria</em>: Animations would showcase a basic fade animation when links are clicked and successfully transitions to the destination page. <br>
 
-<em>Summary</em>:
- * Estimated Completion Time: 
- * Actual Completion Time: 
+<em>Summary</em>
+ * Estimated Completion Time: 8
+ * Actual Completion Time: 13
+
+
 
 <br><br>
 Previous Page: [[Search Engine]]
