@@ -23,4 +23,4 @@ To build both AND and OR results simultaneously using only one iteration over ea
 <br><br>
 To keep results for each database model separate we initialized distinct lists for each, providing us with ten lists total, two for each of five database models. The final step is to combine each set of lists into one list for each model and to place that into a dictionary using the model name as a key. We then return this dictionary to the front end to be used as a json object. 
 <br><br>
-Previous Page: [[Front End]]  
+Previous Page: [[Front End]]  |  Next Page: [[User Stories]]
